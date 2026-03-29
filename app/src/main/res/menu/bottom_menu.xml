@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_home"
+        android:title="Home"
+        android:icon="@android:drawable/ic_menu_agenda" />
+
+    <item
+        android:id="@+id/nav_add"
+        android:title="Add"
+        android:icon="@android:drawable/ic_input_add" />
+
+    <item
+        android:id="@+id/nav_completed"
+        android:title="Done"
+        android:icon="@android:drawable/checkbox_on_background" />
+
+    <item
+        android:id="@+id/nav_about"
+        android:title="About"
+        android:icon="@android:drawable/ic_menu_info_details" />
+</menu>
